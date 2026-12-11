@@ -10,6 +10,7 @@ public class Main {
         Parent parents = new Parent("Parents");
 
         System.out.println("ADVENTURE TIME");
+        System.out.println("Every choice has a consequence!");
         System.out.println();
 
         System.out.println("Player lives with their parents.");
