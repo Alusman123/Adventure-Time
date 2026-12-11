@@ -17,6 +17,8 @@ public class Main {
         System.out.println("Both of their parents are mute.");
         System.out.println("One day, Player travels back to the past.");
         System.out.println("Player must solve their problems to return to the present.");
+        System.out.println("Every choice can change the future.");
+
 
         player.introduce();
         player.showStatus();
