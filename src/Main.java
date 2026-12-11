@@ -26,6 +26,7 @@ public class Main {
         player.introduce();
         player.showStatus();
         parents.introduce();
+        System.out.println("Your adventure starts now!");
 
         Level[] levels = {
             new Level1(),
